@@ -1,22 +1,24 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Bhasa Coding School</title>
+    <title>Bhasa Coding School - Shape Your Future</title>
     <style>
         body {
             font-family: Arial, sans-serif;
-            background-color: #f4f4f9;
+            background-color: #1a1a2e;
+            color: #eaeaea;
             margin: 0;
             padding: 0;
         }
         header {
-            background-color: green;
-            color: white;
-            padding: 10px 0;
+            background-color: #0f3460;
+            color: #eaeaea;
+            padding: 20px 0;
             text-align: center;
         }
         h1 {
             margin: 0;
+            font-size: 2.5em;
         }
         .content {
             padding: 20px;
@@ -24,30 +26,107 @@
         }
         .content p {
             font-size: 18px;
-            color: #555;
+            color: #aaa;
+        }
+        .highlight {
+            color: #00d4ff;
+            font-weight: bold;
         }
         .enroll-button {
             display: inline-block;
             margin-top: 20px;
             padding: 10px 20px;
-            background-color: #007BFF;
-            color: white;
+            background-color: #00d4ff;
+            color: #1a1a2e;
             text-decoration: none;
             border-radius: 5px;
+            font-weight: bold;
         }
         .enroll-button:hover {
-            background-color: #0056b3;
+            background-color: #00a3cc;
+        }
+        .why-us {
+            background-color: #16213e;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+        }
+        .why-us h2 {
+            color: #00d4ff;
+        }
+        .game {
+            margin-top: 30px;
+            padding: 20px;
+            background-color: #0f3460;
+            border-radius: 10px;
+        }
+        .game h2 {
+            color: #00d4ff;
+        }
+        .game p {
+            color: #aaa;
+        }
+        .game input {
+            padding: 10px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 5px;
+        }
+        .game button {
+            padding: 10px 20px;
+            background-color: #00d4ff;
+            color: #1a1a2e;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .game button:hover {
+            background-color: #00a3cc;
         }
     </style>
 </head>
 <body>
     <header>
         <h1>Welcome to Bhasa Coding School</h1>
+        <p>Shape your future with cutting-edge coding skills</p>
     </header>
     <div class="content">
         <p>Learn to code and build your future with us!</p>
-        <p>We offer courses in HTML, CSS, JavaScript, Python, and more.</p>
+        <p>We offer courses in <span class="highlight">HTML</span>, <span class="highlight">CSS</span>, <span class="highlight">JavaScript</span>, <span class="highlight">Python</span>, and more.</p>
         <a href="#" class="enroll-button">Enroll Now</a>
     </div>
+    <div class="why-us">
+        <h2>Why Choose Bhasa Coding School?</h2>
+        <ul>
+            <li>Expert instructors with real-world experience</li>
+            <li>Hands-on projects to build your portfolio</li>
+            <li>State-of-the-art curriculum designed for the future</li>
+            <li>Supportive community of learners and mentors</li>
+        </ul>
+    </div>
+    <div class="game">
+        <h2>Mini Coding Game</h2>
+        <p>Guess the output of this JavaScript code:</p>
+        <pre>
+            console.log("Bhasa" + " " + "Coding");
+        </pre>
+        <input type="text" id="gameInput" placeholder="Your answer here">
+        <button onclick="checkAnswer()">Submit</button>
+        <p id="gameResult"></p>
+    </div>
+    <script>
+        function checkAnswer() {
+            const userAnswer = document.getElementById('gameInput').value.trim();
+            const correctAnswer = "Bhasa Coding";
+            const resultElement = document.getElementById('gameResult');
+            if (userAnswer === correctAnswer) {
+                resultElement.textContent = "Correct! Great job!";
+                resultElement.style.color = "green";
+            } else {
+                resultElement.textContent = "Oops! Try again.";
+                resultElement.style.color = "red";
+            }
+        }
+    </script>
 </body>
 </html>
